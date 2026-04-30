@@ -1,8 +1,8 @@
-# 📚 Biblioteca API REST
+# Biblioteca API REST
 
 API REST desenvolvida com **Java 17 + Spring Boot 3** para gerenciamento de uma biblioteca, com as entidades **Autor** e **Livro**.
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 | Tecnologia | Versão |
 |---|---|
@@ -13,7 +13,7 @@ API REST desenvolvida com **Java 17 + Spring Boot 3** para gerenciamento de uma 
 | Spring Validation | — |
 | Maven | — |
 
-## 🏗️ Arquitetura em Camadas
+## Arquitetura em Camadas
 
 ```
 com.biblioteca
@@ -25,7 +25,7 @@ com.biblioteca
 └── BibliotecaApiApplication.java
 ```
 
-## ▶️ Como Executar
+## Como Executar
 
 ```bash
 # Clone o repositório
@@ -39,7 +39,7 @@ cd biblioteca-api
 A aplicação iniciará em `http://localhost:8080`.  
 Console H2: `http://localhost:8080/h2-console` (JDBC URL: `jdbc:h2:mem:bibliotecadb`)
 
-## 📋 Endpoints
+## Endpoints
 
 ### Autores — `/api/autores`
 
@@ -62,7 +62,7 @@ Console H2: `http://localhost:8080/h2-console` (JDBC URL: `jdbc:h2:mem:bibliotec
 | PUT | `/api/livros/{id}` | Atualiza livro |
 | DELETE | `/api/livros/{id}` | Remove livro |
 
-## 📦 Exemplos de JSON
+## Exemplos de JSON
 
 **POST /api/autores**
 ```json
@@ -83,7 +83,7 @@ Console H2: `http://localhost:8080/h2-console` (JDBC URL: `jdbc:h2:mem:bibliotec
 }
 ```
 
-## 🗃️ Modelo de Dados
+## Modelo de Dados
 
 ```
 Autor (1) ──────────── (N) Livro
@@ -95,7 +95,7 @@ Autor (1) ──────────── (N) Livro
                             autor_id (FK)
 ```
 
-## 📊 Dados de Exemplo
+## Dados de Exemplo
 
 A aplicação carrega automaticamente dados de exemplo ao iniciar:
 - **Autores**: Machado de Assis, Clarice Lispector
