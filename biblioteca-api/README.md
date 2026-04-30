@@ -2,43 +2,6 @@
 
 API REST desenvolvida com **Java 17 + Spring Boot 3** para gerenciamento de uma biblioteca, com as entidades **Autor** e **Livro**.
 
-## Tecnologias
-
-| Tecnologia | Versão |
-|---|---|
-| Java | 17 |
-| Spring Boot | 3.2.0 |
-| Spring Data JPA | — |
-| H2 Database | em memória |
-| Spring Validation | — |
-| Maven | — |
-
-## Arquitetura em Camadas
-
-```
-com.biblioteca
-├── controller/         # RestControllers (AutorController, LivroController)
-├── service/            # Regras de negócio (AutorService, LivroService)
-├── repository/         # Interfaces JPA (AutorRepository, LivroRepository)
-├── model/              # Entidades JPA (Autor, Livro)
-├── dto/                # Objetos de transferência (AutorDTO, LivroDTO)
-└── BibliotecaApiApplication.java
-```
-
-## Como Executar
-
-```bash
-# Clone o repositório
-git clone https://github.com/seu-usuario/biblioteca-api.git
-cd biblioteca-api
-
-# Execute com Maven
-./mvnw spring-boot:run
-```
-
-A aplicação iniciará em `http://localhost:8080`.  
-Console H2: `http://localhost:8080/h2-console` (JDBC URL: `jdbc:h2:mem:bibliotecadb`)
-
 ## Endpoints
 
 ### Autores — `/api/autores`
